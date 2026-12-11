@@ -1,0 +1,9 @@
+{
+ "id": "mo-363072",
+ "num": 39,
+ "tier": "medium",
+ "title": "Frobenius inner product of a zero line-sum matrix and a doubly stochastic matrix",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_363072",
+ "decl": "OMA.S_mo_363072.main"
+}

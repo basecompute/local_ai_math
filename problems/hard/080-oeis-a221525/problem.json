@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a221525",
+ "num": 80,
+ "tier": "hard",
+ "title": "A221525: Number of 0..n arrays of length 5 with each element differing from at least one neighbor by 2 or more.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a221525",
+ "decl": "OMA.S_oeis_a221525.main"
+}

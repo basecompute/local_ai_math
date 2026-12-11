@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a006501",
+ "num": 21,
+ "tier": "simple",
+ "title": "A006501: Expansion of (1+x^2) / ( (1-x)^2 * (1-x^3)^2 ).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a006501",
+ "decl": "OMA.S_oeis_a006501.main"
+}

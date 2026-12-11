@@ -1,0 +1,9 @@
+{
+ "id": "RefactorableNumber.zelinsky_refactorable_progression_conjecture",
+ "num": 20,
+ "tier": "simple",
+ "title": "Zelinsky's Conjecture (2002, Conjecture 32)",
+ "source": "Wikipedia",
+ "module": "FormalConjectures.Wikipedia.RefactorableNumber",
+ "decl": "RefactorableNumber.zelinsky_refactorable_progression_conjecture"
+}

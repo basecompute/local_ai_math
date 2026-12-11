@@ -1,0 +1,10 @@
+{
+ "problem": "oeis-a192941",
+ "checked_at": "2026-12-02T13:50:01",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:20:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nSolution.lean:31:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nSolution.lean:113:4: warning: Unused tactic linter: `push_cast at h3 ⊢` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nSolution.lean:116:4: warning: Unused tactic linter: `push_cast` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nAUDIT_6bd246ef3261d450cb4fdb15\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 1
+}

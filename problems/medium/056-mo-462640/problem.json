@@ -1,0 +1,9 @@
+{
+ "id": "mo-462640",
+ "num": 56,
+ "tier": "medium",
+ "title": "Amalgamation of commutative subrings",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_462640",
+ "decl": "OMA.S_mo_462640.main"
+}

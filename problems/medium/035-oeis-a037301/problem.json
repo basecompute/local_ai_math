@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a037301",
+ "num": 35,
+ "tier": "medium",
+ "title": "A037301: Numbers whose base-2 and base-3 expansions have the same digit sum.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a037301",
+ "decl": "OMA.S_oeis_a037301.main"
+}

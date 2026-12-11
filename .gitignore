@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+lean/formal-conjectures/
+runs/*/attempts/
+runs/*/state.json*
+runs/*/prompt.md
+runs/repro-*
+runs/superfluid.log

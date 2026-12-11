@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a289873",
+ "num": 28,
+ "tier": "simple",
+ "title": "A289873: Related to perfect Wichmann rulers: a(n) = ( n^2 - (mod(n, 6) - 3)^2 ) / 3.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a289873",
+ "decl": "OMA.S_oeis_a289873.main"
+}

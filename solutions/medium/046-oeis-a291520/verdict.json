@@ -1,0 +1,10 @@
+{
+ "problem": "oeis-a291520",
+ "checked_at": "2026-12-02T15:47:11",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:11:20: warning: This simp argument is unused:\n  c4\n\nHint: Omit it from the simp argument list.\n  [apply] simp [val, delta, c2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSolution.lean:11:24: warning: This simp argument is unused:\n  c2\n\nHint: Omit it from the simp argument list.\n  [apply] simp [val, delta, c4]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSolution.lean:16:24: warning: This simp argument is unused:\n  c2\n\nHint: Omit it from the simp argument list.\n  [apply] simp [val, delta, c4]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSolution.lean:26:13: warning: This simp argument is unused:\n  delta\n\nHint: Omit it from the simp argument list.\n  [apply] simp [val, c4, c2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSolution.lean:26:20: warning: This simp argument is unused:\n  c4\n\nHint: Omit it from the simp argument list.\n  [apply] simp [val, delta, c2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSolution.lean:26:24: warning: This simp argument is unused:\n  c2\n\nHint: Omit it from the simp argument list.\n  [apply] simp [val, delta, c4]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nAUDIT_64ab1e0ef71cb8b6d0ce1037\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 2
+}

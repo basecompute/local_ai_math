@@ -1,0 +1,9 @@
+{
+ "id": "mo-421810",
+ "num": 59,
+ "tier": "medium",
+ "title": "Derivative of characteristic polynomial of a graph and derivative of characteristic polynomial of a vertex-deleted subgraph have a common root",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_421810",
+ "decl": "OMA.S_mo_421810.main"
+}

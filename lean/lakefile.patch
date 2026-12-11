@@ -1,0 +1,13 @@
+diff --git a/lakefile.toml b/lakefile.toml
+index 60747447..36f92957 100644
+--- a/lakefile.toml
++++ b/lakefile.toml
+@@ -70,3 +70,8 @@ srcDir = "scripts"
+ root = "extract_names"
+ exeName = "extract_names"
+ supportInterpreter = true
++
++[[lean_lib]]
++name = "OMAStatements"
++globs = ["OMAStatements.+"]
++leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }

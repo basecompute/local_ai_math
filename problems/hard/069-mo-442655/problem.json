@@ -1,0 +1,9 @@
+{
+ "id": "mo-442655",
+ "num": 69,
+ "tier": "hard",
+ "title": "Distance between unitary and anti-unitary matrices",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_442655",
+ "decl": "OMA.S_mo_442655.main"
+}

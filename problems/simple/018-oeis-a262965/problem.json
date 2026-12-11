@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a262965",
+ "num": 18,
+ "tier": "simple",
+ "title": "A262965: Least number k such that k mod s = prime(n) where s is the sum of the distinct primes dividing k.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a262965",
+ "decl": "OMA.S_oeis_a262965.main"
+}

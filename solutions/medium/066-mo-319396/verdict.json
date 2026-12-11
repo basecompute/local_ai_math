@@ -1,0 +1,10 @@
+{
+ "problem": "mo-319396",
+ "checked_at": "2026-12-02T16:46:43",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:121:10: warning: This simp argument is unused:\n  Measure.dirac_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nAUDIT_1bfaf9f765e8de61e245ce54\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 1
+}

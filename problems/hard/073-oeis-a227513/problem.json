@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a227513",
+ "num": 73,
+ "tier": "hard",
+ "title": "A227513: Round(-1/n + 1/log((2n+1)/(2n-1))).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a227513",
+ "decl": "OMA.S_oeis_a227513.main"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a162475",
+ "num": 38,
+ "tier": "medium",
+ "title": "A162475: Expansion of c(x/(1-x)^4), c(x) the g.f. of A000108.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a162475",
+ "decl": "OMA.S_oeis_a162475.main"
+}

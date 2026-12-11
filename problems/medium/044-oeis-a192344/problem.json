@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a192344",
+ "num": 44,
+ "tier": "medium",
+ "title": "A192344: Constant term of the reduction of n-th polynomial at A161516 by x^2->x+1.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a192344",
+ "decl": "OMA.S_oeis_a192344.main"
+}

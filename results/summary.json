@@ -1,0 +1,176 @@
+{
+ "model": "Qwen3.8-Flash-Next",
+ "min_reference_proof_lines": 6,
+ "configs": {
+  "simple": {
+   "run_name": "simple-medium",
+   "pi": {
+    "command": "pi",
+    "provider": "local",
+    "model": "Qwen3.8-Flash-Next",
+    "thinking": null,
+    "extra_args": [
+     "--no-context-files",
+     "--offline"
+    ]
+   },
+   "max_output_tokens_per_attempt": 200000,
+   "max_total_tokens_per_attempt": null,
+   "max_attempts_per_problem": 3,
+   "attempt_timeout_minutes": 60,
+   "concurrency": 10,
+   "check_timeout_seconds": 600,
+   "scratch_lean_timeout_seconds": 300,
+   "order": [
+    "simple",
+    "medium",
+    "hard"
+   ],
+   "dashboard_port": 8765,
+   "infra_error_retries": 5,
+   "infra_error_wait_seconds": 30
+  },
+  "medium": {
+   "run_name": "simple-medium",
+   "pi": {
+    "command": "pi",
+    "provider": "local",
+    "model": "Qwen3.8-Flash-Next",
+    "thinking": null,
+    "extra_args": [
+     "--no-context-files",
+     "--offline"
+    ]
+   },
+   "max_output_tokens_per_attempt": 200000,
+   "max_total_tokens_per_attempt": null,
+   "max_attempts_per_problem": 3,
+   "attempt_timeout_minutes": 60,
+   "concurrency": 10,
+   "check_timeout_seconds": 600,
+   "scratch_lean_timeout_seconds": 300,
+   "order": [
+    "simple",
+    "medium",
+    "hard"
+   ],
+   "dashboard_port": 8765,
+   "infra_error_retries": 5,
+   "infra_error_wait_seconds": 30
+  },
+  "hard": {
+   "run_name": "hard",
+   "pi": {
+    "command": "pi",
+    "provider": "local",
+    "model": "Qwen3.8-Flash-Next",
+    "thinking": null,
+    "extra_args": [
+     "--no-context-files",
+     "--offline"
+    ]
+   },
+   "max_output_tokens_per_attempt": 500000,
+   "max_total_tokens_per_attempt": null,
+   "max_attempts_per_problem": 3,
+   "attempt_timeout_minutes": 150,
+   "concurrency": 10,
+   "check_timeout_seconds": 600,
+   "scratch_lean_timeout_seconds": 300,
+   "order": [
+    "simple",
+    "medium",
+    "hard"
+   ],
+   "dashboard_port": 8765,
+   "infra_error_retries": 5,
+   "infra_error_wait_seconds": 30
+  }
+ },
+ "tiers": {
+  "simple": {
+   "solved": 33,
+   "not_solved": 0,
+   "total": 33,
+   "solved_first_attempt": 30,
+   "attempts": 36,
+   "infra_errors": 21,
+   "out_tokens": 3245984,
+   "in_tokens": 4746644,
+   "total_tokens": 102019885,
+   "median_model_proof_lines": 86,
+   "median_reference_proof_lines_solved": 10,
+   "median_out_tokens_solving_attempt": 54062,
+   "outcomes": {
+    "solved": 33,
+    "token_budget": 2,
+    "timeout": 1,
+    "gave_up": 0,
+    "infra_error": 21
+   }
+  },
+  "medium": {
+   "solved": 31,
+   "not_solved": 2,
+   "total": 33,
+   "solved_first_attempt": 22,
+   "attempts": 49,
+   "infra_errors": 1,
+   "out_tokens": 6518579,
+   "in_tokens": 9239687,
+   "total_tokens": 326561759,
+   "median_model_proof_lines": 157,
+   "median_reference_proof_lines_solved": 41,
+   "median_out_tokens_solving_attempt": 110884,
+   "outcomes": {
+    "solved": 31,
+    "token_budget": 13,
+    "timeout": 3,
+    "gave_up": 2,
+    "infra_error": 1
+   }
+  },
+  "hard": {
+   "solved": 13,
+   "not_solved": 2,
+   "total": 15,
+   "solved_first_attempt": 7,
+   "attempts": 26,
+   "infra_errors": 3,
+   "out_tokens": 7796052,
+   "in_tokens": 11452845,
+   "total_tokens": 935971048,
+   "median_model_proof_lines": 545,
+   "median_reference_proof_lines_solved": 191,
+   "median_out_tokens_solving_attempt": 253639,
+   "outcomes": {
+    "solved": 13,
+    "token_budget": 5,
+    "timeout": 3,
+    "gave_up": 5,
+    "infra_error": 3
+   }
+  },
+  "all": {
+   "solved": 77,
+   "not_solved": 4,
+   "total": 81,
+   "solved_first_attempt": 59,
+   "attempts": 111,
+   "infra_errors": 25,
+   "out_tokens": 17560615,
+   "in_tokens": 25439176,
+   "total_tokens": 1364552692,
+   "median_model_proof_lines": 137,
+   "median_reference_proof_lines_solved": 29,
+   "median_out_tokens_solving_attempt": 102274,
+   "outcomes": {
+    "solved": 77,
+    "token_budget": 20,
+    "timeout": 7,
+    "gave_up": 7,
+    "infra_error": 25
+   }
+  }
+ }
+}

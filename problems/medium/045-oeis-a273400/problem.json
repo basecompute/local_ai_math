@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a273400",
+ "num": 45,
+ "tier": "medium",
+ "title": "A273400: a(n) = Catalan(Catalan(Catalan(n))).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a273400",
+ "decl": "OMA.S_oeis_a273400.main"
+}

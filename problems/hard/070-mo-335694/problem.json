@@ -1,0 +1,9 @@
+{
+ "id": "mo-335694",
+ "num": 70,
+ "tier": "hard",
+ "title": "Divisibility of the derivatives of a polynomial",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_335694",
+ "decl": "OMA.S_mo_335694.main"
+}

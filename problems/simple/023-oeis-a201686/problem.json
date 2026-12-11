@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a201686",
+ "num": 23,
+ "tier": "simple",
+ "title": "A201686: a(n) = binomial(n, [n/2]) - 2.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a201686",
+ "decl": "OMA.S_oeis_a201686.main"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a135231",
+ "num": 51,
+ "tier": "medium",
+ "title": "A135231: Row sums of triangle A135230.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a135231",
+ "decl": "OMA.S_oeis_a135231.main"
+}

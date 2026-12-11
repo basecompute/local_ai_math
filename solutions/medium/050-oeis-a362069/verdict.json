@@ -1,0 +1,10 @@
+{
+ "problem": "oeis-a362069",
+ "checked_at": "2026-12-02T15:44:47",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:74:29: warning: Variable name `hX` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hX\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nSolution.lean:199:35: warning: Variable name `hp` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hp\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nAUDIT_4aca7aa8bb98d899d615b5c9\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 1
+}

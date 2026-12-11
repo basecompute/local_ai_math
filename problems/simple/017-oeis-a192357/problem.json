@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a192357",
+ "num": 17,
+ "tier": "simple",
+ "title": "A192357: Constant term of the reduction of the polynomial p(n,x)=(1/2)((x+3)^n+(x-3)^n) by x^2->x+1.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a192357",
+ "decl": "OMA.S_oeis_a192357.main"
+}

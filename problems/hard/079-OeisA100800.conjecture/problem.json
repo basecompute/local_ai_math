@@ -1,0 +1,9 @@
+{
+ "id": "OeisA100800.conjecture",
+ "num": 79,
+ "tier": "hard",
+ "title": "Conjectures associated with A100800",
+ "source": "OEIS",
+ "module": "FormalConjectures.OEIS.«100800»",
+ "decl": "OeisA100800.conjecture"
+}

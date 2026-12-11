@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a057663",
+ "num": 47,
+ "tier": "medium",
+ "title": "A057663: Primes p such that p + 2^p is also a prime.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a057663",
+ "decl": "OMA.S_oeis_a057663.main"
+}

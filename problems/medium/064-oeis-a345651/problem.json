@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a345651",
+ "num": 64,
+ "tier": "medium",
+ "title": "A345651: Fourth column of A008296.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a345651",
+ "decl": "OMA.S_oeis_a345651.main"
+}

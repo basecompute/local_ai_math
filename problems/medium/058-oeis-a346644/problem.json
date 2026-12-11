@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a346644",
+ "num": 58,
+ "tier": "medium",
+ "title": "A346644: Least k >= 1 such that sigma(k)/tau(k) has denominator n or zero if no k exists.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a346644",
+ "decl": "OMA.S_oeis_a346644.main"
+}

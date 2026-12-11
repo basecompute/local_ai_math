@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a332446",
+ "num": 7,
+ "tier": "simple",
+ "title": "A332446: Numbers k for which A087808(sigma(k)) is equal to A087808(2*k).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a332446",
+ "decl": "OMA.S_oeis_a332446.main"
+}

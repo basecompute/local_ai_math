@@ -1,0 +1,9 @@
+{
+ "id": "mo-205907",
+ "num": 65,
+ "tier": "medium",
+ "title": "Degree of Chebyshev polynomial necessary",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_205907",
+ "decl": "OMA.S_mo_205907.main"
+}

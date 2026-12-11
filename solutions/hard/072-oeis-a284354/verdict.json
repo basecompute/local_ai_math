@@ -1,0 +1,10 @@
+{
+ "problem": "oeis-a284354",
+ "checked_at": "2026-12-03T10:41:29",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:160:25: warning: Variable name `h` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _h\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nSolution.lean:334:4: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nSolution.lean:348:4: warning: Unused tactic linter: `(try omega)` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nSolution.lean:352:4: warning: Unused tactic linter: `(try omega)` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nAUDIT_e29840d2c5a5622a730d1191\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 1
+}

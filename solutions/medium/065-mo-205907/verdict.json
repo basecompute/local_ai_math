@@ -1,0 +1,10 @@
+{
+ "problem": "mo-205907",
+ "checked_at": "2026-12-02T16:55:22",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:39:47: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nSolution.lean:59:8: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nSolution.lean:170:35: warning: `Fin.lt_iff_val_lt_val` has been deprecated: Use `Fin.lt_def` instead\nSolution.lean:182:35: warning: `Fin.lt_iff_val_lt_val` has been deprecated: Use `Fin.lt_def` instead\nAUDIT_789edae3d1db1bfec3d41b44\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 1
+}

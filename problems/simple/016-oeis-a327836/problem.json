@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a327836",
+ "num": 16,
+ "tier": "simple",
+ "title": "A327836: Least k > 0 such that n^k == 1 (mod (n+1)^(n+1)).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a327836",
+ "decl": "OMA.S_oeis_a327836.main"
+}

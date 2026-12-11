@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a378616",
+ "num": 33,
+ "tier": "simple",
+ "title": "A378616: Greatest non prime power <= prime(n).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a378616",
+ "decl": "OMA.S_oeis_a378616.main"
+}

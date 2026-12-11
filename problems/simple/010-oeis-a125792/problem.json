@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a125792",
+ "num": 10,
+ "tier": "simple",
+ "title": "A125792: Column 2 of table A125790; also equals row sums of matrix power A078121^2.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a125792",
+ "decl": "OMA.S_oeis_a125792.main"
+}

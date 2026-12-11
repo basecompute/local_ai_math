@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a067360",
+ "num": 42,
+ "tier": "medium",
+ "title": "A067360: a(n) = 17^n sin(2n arctan(1/4)) or numerator of tan(2n arctan(1/4)).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a067360",
+ "decl": "OMA.S_oeis_a067360.main"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a220898",
+ "num": 61,
+ "tier": "medium",
+ "title": "A220898: Number of primitive maps on n edges.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a220898",
+ "decl": "OMA.S_oeis_a220898.main"
+}

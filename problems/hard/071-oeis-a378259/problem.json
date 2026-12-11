@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a378259",
+ "num": 71,
+ "tier": "hard",
+ "title": "A378259: G.f. satisfies A(x) = Sum_{n>=1} A(x^(2*n))/A(x^n), with A(0) = 0 and A'(0) = 1.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a378259",
+ "decl": "OMA.S_oeis_a378259.main"
+}

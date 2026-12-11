@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a261681",
+ "num": 37,
+ "tier": "medium",
+ "title": "A261681: a(n) = 2^n + binomial(n, floor(n/2)) - 1.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a261681",
+ "decl": "OMA.S_oeis_a261681.main"
+}

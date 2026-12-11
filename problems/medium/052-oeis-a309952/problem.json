@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a309952",
+ "num": 52,
+ "tier": "medium",
+ "title": "A309952: XOR contraction of binary representation of n.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a309952",
+ "decl": "OMA.S_oeis_a309952.main"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a307091",
+ "num": 74,
+ "tier": "hard",
+ "title": "A307091: a(n) = Sum_{k=0..floor(n/2)} (-1)^k * binomial(n,2*k)^2.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a307091",
+ "decl": "OMA.S_oeis_a307091.main"
+}

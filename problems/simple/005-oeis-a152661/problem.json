@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a152661",
+ "num": 5,
+ "tier": "simple",
+ "title": "A152661: Number of permutations of [n] for which the first two entries have the same parity (n>=2).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a152661",
+ "decl": "OMA.S_oeis_a152661.main"
+}

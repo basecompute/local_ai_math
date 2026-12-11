@@ -1,0 +1,9 @@
+{
+ "id": "mo-449981",
+ "num": 41,
+ "tier": "medium",
+ "title": "Recursion for the number of partitions of $m^n-1$ into powers of $m$",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_449981",
+ "decl": "OMA.S_mo_449981.main"
+}

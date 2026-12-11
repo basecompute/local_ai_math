@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a273871",
+ "num": 40,
+ "tier": "medium",
+ "title": "A273871: Primes p such that (4^(p-1)-1) == 0 mod ((p-1)^2+1).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a273871",
+ "decl": "OMA.S_oeis_a273871.main"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a290744",
+ "num": 26,
+ "tier": "simple",
+ "title": "A290744: Maximum number of distinct Lyndon factors that can appear in words of length n over an alphabet of size 5.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a290744",
+ "decl": "OMA.S_oeis_a290744.main"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "mo-430643",
+ "num": 78,
+ "tier": "hard",
+ "title": "An arithmetic inequality",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_430643",
+ "decl": "OMA.S_mo_430643.main"
+}

@@ -1,0 +1,137 @@
+num,id,tier,attempt,status,counted,stop,verdict,polarity,out_tokens,in_tokens,total_tokens,turns,tool_calls,checks,reason
+2,oeis-a121636,simple,1,solved,True,check_accepted,accepted,proof,24958,36608,254590,12,14,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+3,oeis-a131935,simple,1,solved,True,check_accepted,accepted,proof,51728,72311,951943,29,29,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+4,oeis-a071282,simple,1,infra_error,False,model_stopped,rejected,proof,22203,32544,280175,17,18,0,lint: forbidden: 'sorry'
+4,oeis-a071282,simple,2,solved,True,check_accepted,accepted,proof,54062,83308,1362586,38,40,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+5,oeis-a152661,simple,1,token_budget,True,token_budget,rejected,proof,200019,259997,11083747,97,98,1,does not compile
+5,oeis-a152661,simple,2,infra_error,False,model_stopped,rejected,proof,2875,6660,14911,4,5,0,lint: forbidden: 'sorry'
+5,oeis-a152661,simple,3,infra_error,False,model_stopped,rejected,disproof,20030,34760,211206,15,14,0,lint: forbidden: 'sorry'; first line must be: import OMAStatements.S_oeis_a152661; must contain exactly one `theorem OMA.solution : type_of% @OMA.S_oeis_a152661.main := ...` or exactly one `theorem OM
+5,oeis-a152661,simple,4,solved,True,check_accepted,accepted,proof,27109,39197,336386,15,15,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+6,oeis-a180195,simple,1,solved,True,check_accepted,accepted,proof,39809,50721,413602,13,14,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+7,oeis-a332446,simple,1,solved,True,check_accepted,accepted,proof,17511,31031,300446,21,23,4,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+8,oeis-a343913,simple,1,token_budget,True,token_budget,rejected,proof,200012,218458,3934488,31,32,0,lint: forbidden: 'sorry'
+8,oeis-a343913,simple,2,infra_error,False,model_stopped,rejected,proof,33669,25461,131066,9,8,1,lint: forbidden: 'sorry'
+8,oeis-a343913,simple,3,solved,True,check_accepted,accepted,proof,67430,80574,810276,15,16,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+9,oeis-a004395,simple,1,solved,True,check_accepted,accepted,proof,132571,204965,8409216,97,97,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+10,oeis-a125792,simple,1,solved,True,check_accepted,accepted,proof,12375,22846,199573,15,17,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+11,oeis-a157713,simple,1,solved,True,check_accepted,accepted,proof,38086,51714,459464,18,20,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+12,oeis-a108475,simple,1,solved,True,check_accepted,accepted,proof,85993,132032,2366121,39,39,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+13,oeis-a108476,simple,1,solved,True,check_accepted,accepted,proof,79889,110510,1592767,27,29,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+14,oeis-a127769,simple,1,solved,True,check_accepted,accepted,proof,42794,57352,623922,23,23,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+15,oeis-a192941,simple,1,solved,True,check_accepted,accepted,proof,80317,122356,1908145,39,44,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+16,oeis-a327836,simple,1,solved,True,check_accepted,accepted,proof,40485,58334,693507,22,25,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+17,oeis-a192357,simple,1,solved,True,check_accepted,accepted,proof,102274,162232,4226106,58,60,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+18,oeis-a262965,simple,1,timeout,True,timeout,rejected,proof,80414,109309,1511963,34,34,0,lint: forbidden: 'sorry'
+18,oeis-a262965,simple,2,solved,True,check_accepted,accepted,proof,39325,74573,1167850,36,39,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+19,oeis-a337951,simple,1,solved,True,check_accepted,accepted,proof,21970,32325,196887,13,14,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+20,RefactorableNumber.zelinsky_refactorable_progression_conjecture,simple,1,solved,True,check_accepted,accepted,proof,55769,107216,2447017,40,41,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+21,oeis-a006501,simple,1,solved,True,check_accepted,accepted,proof,6938,29095,210625,17,18,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+22,oeis-a056158,simple,1,solved,True,check_accepted,accepted,proof,9249,14060,62221,6,6,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+23,oeis-a201686,simple,1,solved,True,check_accepted,accepted,proof,104908,141264,3463324,42,44,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+24,oeis-a121285,simple,1,solved,True,check_accepted,accepted,proof,132289,186031,4835184,59,59,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+25,oeis-a122122,simple,1,solved,True,check_accepted,accepted,proof,99824,157020,4365900,59,63,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+26,oeis-a290744,simple,1,infra_error,False,model_stopped,rejected,proof,98964,124959,1865907,30,29,0,lint: forbidden: 'sorry'
+26,oeis-a290744,simple,2,infra_error,False,model_stopped,rejected,proof,14291,18693,39128,4,5,0,lint: forbidden: 'sorry'
+26,oeis-a290744,simple,3,solved,True,check_accepted,accepted,proof,131018,198582,5831040,70,70,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+27,oeis-a026021,simple,1,infra_error,False,model_stopped,rejected,proof,138124,191467,3559543,39,40,0,lint: forbidden: 'sorry'
+27,oeis-a026021,simple,2,infra_error,False,model_stopped,rejected,proof,190,869,2083,2,2,0,lint: forbidden: 'sorry'
+27,oeis-a026021,simple,3,solved,True,check_accepted,accepted,proof,166378,220934,6762736,58,58,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+28,oeis-a289873,simple,1,infra_error,False,model_stopped,rejected,proof,97765,115101,2000258,33,32,0,lint: forbidden: 'sorry'
+28,oeis-a289873,simple,2,infra_error,False,model_stopped,rejected,proof,0,0,0,1,0,0,lint: forbidden: 'sorry'
+28,oeis-a289873,simple,3,infra_error,False,model_stopped,rejected,proof,0,0,0,1,0,0,lint: forbidden: 'sorry'
+28,oeis-a289873,simple,4,infra_error,False,model_stopped,rejected,proof,0,0,0,1,0,0,lint: forbidden: 'sorry'
+28,oeis-a289873,simple,5,solved,True,check_accepted,accepted,proof,116036,155825,3146741,47,47,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+29,oeis-a374192,simple,1,solved,True,check_accepted,accepted,proof,24684,42090,437206,20,21,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+30,oeis-a127711,simple,1,infra_error,False,model_stopped,rejected,proof,55175,78863,1118102,33,33,0,lint: forbidden: 'sorry'
+30,oeis-a127711,simple,2,solved,True,check_accepted,accepted,proof,81159,140723,3617466,61,67,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+31,oeis-a203166,simple,1,infra_error,False,model_stopped,rejected,proof,41542,50301,185539,12,13,0,lint: forbidden: 'sorry'
+31,oeis-a203166,simple,2,infra_error,False,model_stopped,rejected,proof,0,0,0,1,0,0,lint: forbidden: 'sorry'
+31,oeis-a203166,simple,3,infra_error,False,model_stopped,rejected,proof,0,0,0,1,0,0,lint: forbidden: 'sorry'
+31,oeis-a203166,simple,4,solved,True,check_accepted,accepted,proof,138632,297241,6272673,73,73,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+32,oeis-a274504,simple,1,infra_error,False,model_stopped,rejected,proof,2367,4866,11329,4,3,0,lint: forbidden: 'sorry'
+32,oeis-a274504,simple,2,infra_error,False,model_stopped,rejected,proof,16458,3744,22250,3,4,0,lint: forbidden: 'sorry'
+32,oeis-a274504,simple,3,infra_error,False,model_stopped,rejected,proof,5401,7783,17280,4,6,0,lint: forbidden: 'sorry'
+32,oeis-a274504,simple,4,infra_error,False,model_stopped,rejected,proof,1511,3469,8052,4,3,0,lint: forbidden: 'sorry'
+32,oeis-a274504,simple,5,solved,True,check_accepted,accepted,proof,51433,93193,1540594,40,42,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+33,oeis-a378616,simple,1,infra_error,False,model_stopped,rejected,proof,5844,11702,51594,7,9,0,lint: forbidden: 'sorry'
+33,oeis-a378616,simple,2,solved,True,check_accepted,accepted,proof,45770,98744,2356354,56,61,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+34,oeis-a387064,simple,1,solved,True,check_accepted,accepted,proof,86357,142631,4348796,66,70,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+35,oeis-a037301,medium,1,solved,True,check_accepted,accepted,proof,30462,47435,416841,22,25,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+36,oeis-a217214,medium,1,solved,True,check_accepted,accepted,proof,171491,253158,8738249,75,83,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+37,oeis-a261681,medium,1,token_budget,True,token_budget,rejected,proof,200016,274475,14308203,117,117,0,lint: forbidden: 'sorry'
+37,oeis-a261681,medium,2,token_budget,True,token_budget,rejected,proof,200001,232487,5640029,53,55,0,lint: forbidden: 'sorry'
+37,oeis-a261681,medium,3,solved,True,check_accepted,accepted,proof,104706,130182,1991304,31,34,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+38,oeis-a162475,medium,1,token_budget,True,token_budget,rejected,proof,200029,253784,8309787,56,58,0,lint: forbidden: 'sorry'
+38,oeis-a162475,medium,2,token_budget,True,token_budget,rejected,proof,200650,264632,9438082,77,81,0,does not compile
+38,oeis-a162475,medium,3,token_budget,True,token_budget,rejected,proof,200012,249817,8517319,66,66,0,lint: forbidden: 'sorry'
+39,mo-363072,medium,1,token_budget,True,token_budget,rejected,proof,200085,307120,18295109,108,115,0,lint: forbidden: 'sorry'
+39,mo-363072,medium,2,token_budget,True,token_budget,rejected,proof,200015,273860,8185786,56,64,0,lint: forbidden: 'sorry'
+39,mo-363072,medium,3,solved,True,check_accepted,accepted,proof,118187,183179,6922294,69,70,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+40,oeis-a273871,medium,1,solved,True,check_accepted,accepted,proof,32363,57087,730986,26,28,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+41,mo-449981,medium,1,token_budget,True,token_budget,rejected,proof,200006,230694,7806023,66,69,0,lint: forbidden: 'sorry'
+41,mo-449981,medium,2,solved,True,check_accepted,accepted,proof,51546,85521,1578859,41,43,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+42,oeis-a067360,medium,1,solved,True,check_accepted,accepted,proof,80657,115781,2091862,39,39,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+43,oeis-a112992,medium,1,solved,True,check_accepted,accepted,proof,50527,65378,707777,24,25,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+44,oeis-a192344,medium,1,solved,True,check_accepted,accepted,proof,183737,271198,10855703,100,103,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+45,oeis-a273400,medium,1,timeout,True,timeout,rejected,proof,4587,8452,27631,5,5,0,lint: forbidden: 'sorry'
+45,oeis-a273400,medium,2,solved,True,check_accepted,accepted,proof,89973,134783,2951156,49,49,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+46,oeis-a291520,medium,1,token_budget,True,token_budget,rejected,proof,200018,274034,9100515,82,85,0,does not compile
+46,oeis-a291520,medium,2,solved,True,check_accepted,accepted,proof,106700,150642,3823934,56,56,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+47,oeis-a057663,medium,1,solved,True,check_accepted,accepted,proof,69630,102937,2016279,41,43,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+48,oeis-a210374,medium,1,solved,True,check_accepted,accepted,proof,191055,307088,16441567,132,134,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+49,oeis-a304030,medium,1,solved,True,check_accepted,accepted,proof,47859,76615,1187130,39,40,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+50,oeis-a362069,medium,1,solved,True,check_accepted,accepted,proof,187873,259010,7455395,64,65,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+51,oeis-a135231,medium,1,solved,True,check_accepted,accepted,proof,115059,180236,5021567,71,71,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+52,oeis-a309952,medium,1,solved,True,check_accepted,accepted,proof,44722,68408,725482,26,30,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+53,oeis-a059140,medium,1,infra_error,False,model_stopped,rejected,proof,24229,26049,194514,14,18,0,lint: forbidden: 'sorry'
+53,oeis-a059140,medium,2,solved,True,check_accepted,accepted,proof,148853,199710,6296723,52,56,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+54,oeis-a273700,medium,1,token_budget,True,token_budget,rejected,disproof,206400,284174,12234574,139,139,0,lint: forbidden: 'native_decide'; forbidden: 'decide := true'; must contain exactly one `theorem OMA.solution : type_of% @OMA.S_oeis_a273700.main := ...` or exactly one `theorem OMA.disproof : ¬ (type
+54,oeis-a273700,medium,2,solved,True,check_accepted,accepted,proof,110884,158665,4050925,53,56,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+55,mo-408352,medium,1,solved,True,check_accepted,accepted,proof,64708,84496,974804,21,24,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+56,mo-462640,medium,1,solved,True,check_accepted,accepted,proof,118324,186716,6826128,77,77,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+57,oeis-a334765,medium,1,solved,True,check_accepted,accepted,proof,191245,279205,11788722,101,104,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+58,oeis-a346644,medium,1,token_budget,True,token_budget,rejected,disproof,200015,221481,9278549,66,66,1,lint: forbidden: 'sorry'; first line must be: import OMAStatements.S_oeis_a346644; must contain exactly one `theorem OMA.solution : type_of% @OMA.S_oeis_a346644.main := ...` or exactly one `theorem OM
+58,oeis-a346644,medium,2,timeout,True,timeout,rejected,proof,16365,20881,72062,5,7,0,lint: forbidden: 'sorry'
+58,oeis-a346644,medium,3,token_budget,True,token_budget,rejected,proof,200068,286801,14666709,95,97,0,lint: forbidden: 'sorry'
+59,mo-421810,medium,1,timeout,True,timeout,rejected,proof,174902,277738,13671022,116,116,0,lint: forbidden: 'sorry'
+59,mo-421810,medium,2,gave_up,True,model_stopped,rejected,proof,81310,89262,1557068,39,38,0,lint: forbidden: 'sorry'
+59,mo-421810,medium,3,solved,True,check_accepted,accepted,proof,145052,248532,12480112,106,110,4,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+60,mo-460786,medium,1,token_budget,True,token_budget,rejected,disproof,200435,257241,6899916,60,60,0,lint: first line must be: import OMAStatements.S_mo_460786; must contain exactly one `theorem OMA.solution : type_of% @OMA.S_mo_460786.main := ...` or exactly one `theorem OMA.disproof : ¬ (type_of% @
+60,mo-460786,medium,2,solved,True,check_accepted,accepted,proof,113584,199233,8605425,94,96,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+61,oeis-a220898,medium,1,gave_up,True,model_stopped,rejected,proof,183197,245117,8611098,83,84,0,lint: forbidden: 'sorry'
+61,oeis-a220898,medium,2,solved,True,check_accepted,accepted,proof,192200,283574,12472958,85,90,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+62,oeis-a054118,medium,1,solved,True,check_accepted,accepted,proof,81928,105838,1467254,22,22,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+63,mo-503562,medium,1,solved,True,check_accepted,accepted,proof,143673,186675,4996460,53,53,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+64,oeis-a345651,medium,1,solved,True,check_accepted,accepted,proof,136877,214032,6896573,82,83,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+65,mo-205907,medium,1,solved,True,check_accepted,accepted,proof,137756,244171,10746855,89,89,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+66,mo-319396,medium,1,solved,True,check_accepted,accepted,proof,94129,168971,6181820,82,84,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+67,oeis-a354478,medium,1,solved,True,check_accepted,accepted,proof,70479,113132,2306619,46,46,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+68,oeis-a289060,hard,1,timeout,True,timeout,rejected,disproof,128421,195815,4233612,52,53,1,does not compile
+68,oeis-a289060,hard,2,solved,True,check_accepted,accepted,proof,260087,338903,13672654,71,73,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+69,mo-442655,hard,1,infra_error,False,model_stopped,rejected,proof,96554,125872,2151451,35,34,0,lint: forbidden: 'sorry'
+69,mo-442655,hard,2,solved,True,check_accepted,accepted,proof,355701,543302,47600315,187,187,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+70,mo-335694,hard,1,infra_error,False,model_stopped,rejected,proof,58040,48603,545262,20,18,0,lint: forbidden: 'sorry'
+70,mo-335694,hard,2,solved,True,check_accepted,accepted,proof,170815,248932,10387875,84,84,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+71,oeis-a378259,hard,1,infra_error,False,model_stopped,rejected,proof,151969,199069,4964453,62,60,0,lint: forbidden: 'sorry'
+71,oeis-a378259,hard,2,token_budget,True,token_budget,rejected,proof,500176,762473,138617145,377,377,1,does not compile
+71,oeis-a378259,hard,3,solved,True,check_accepted,accepted,proof,184306,283180,15292190,122,128,3,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+72,oeis-a284354,hard,1,solved,True,check_accepted,accepted,proof,184805,248845,10004722,77,79,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+73,oeis-a227513,hard,1,token_budget,True,token_budget,rejected,proof,500005,722057,88165999,244,244,0,lint: forbidden: 'sorry'
+73,oeis-a227513,hard,2,token_budget,True,token_budget,rejected,proof,500019,710788,63508869,214,218,0,lint: forbidden: 'sorry'
+73,oeis-a227513,hard,3,solved,True,check_accepted,accepted,proof,253639,384848,25735447,126,131,3,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+74,oeis-a307091,hard,1,gave_up,True,model_stopped,rejected,proof,320927,437682,26584401,143,143,2,does not compile
+74,oeis-a307091,hard,2,timeout,True,timeout,rejected,proof,8555,12263,30034,4,6,0,lint: forbidden: 'sorry'
+74,oeis-a307091,hard,3,gave_up,True,model_stopped,rejected,disproof,202929,279001,13723530,102,101,3,lint: must contain exactly one `theorem OMA.solution : type_of% @OMA.S_oeis_a307091.main := ...` or exactly one `theorem OMA.disproof : ¬ (type_of% @OMA.S_oeis_a307091.main) := ...`
+75,arxiv-2008.08020,hard,1,solved,True,check_accepted,accepted,proof,215087,302694,14535061,97,102,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+76,oeis-a099237,hard,1,solved,True,check_accepted,accepted,proof,120260,176442,5327507,63,62,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+77,oeis-a184679,hard,1,solved,True,check_accepted,accepted,proof,352594,500382,40172016,161,163,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+78,mo-430643,hard,1,timeout,True,timeout,rejected,disproof,422668,989963,47948055,192,192,0,does not compile
+78,mo-430643,hard,2,solved,True,check_accepted,accepted,proof,377113,566143,65031576,261,261,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+79,OeisA100800.conjecture,hard,1,gave_up,True,model_stopped,rejected,disproof,217633,282775,11897528,78,79,3,lint: must contain exactly one `theorem OMA.solution : type_of% @OeisA100800.conjecture := ...` or exactly one `theorem OMA.disproof : ¬ (type_of% @OeisA100800.conjecture) := ...`
+79,OeisA100800.conjecture,hard,2,gave_up,True,model_stopped,rejected,proof,213993,268082,11180571,76,78,3,does not compile
+79,OeisA100800.conjecture,hard,3,gave_up,True,model_stopped,rejected,proof,124809,160544,3228329,41,44,1,does not compile
+80,oeis-a221525,hard,1,token_budget,True,token_budget,rejected,proof,500053,775928,121762125,336,340,0,lint: forbidden: 'sorry'
+80,oeis-a221525,hard,2,solved,True,check_accepted,accepted,proof,328178,470181,39015831,169,172,2,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+81,oeis-a286066,hard,1,solved,True,check_accepted,accepted,proof,291213,415977,27172982,147,148,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+84,mo-334885,hard,1,token_budget,True,token_budget,rejected,disproof,508269,633227,60727032,228,228,0,lint: forbidden: 'sorry'; must contain exactly one `theorem OMA.solution : type_of% @OMA.S_mo_334885.main := ...` or exactly one `theorem OMA.disproof : ¬ (type_of% @OMA.S_mo_334885.main) := ...`
+84,mo-334885,hard,2,solved,True,check_accepted,accepted,proof,247234,368874,22754476,145,146,1,"kernel accepted; axioms within propext, Classical.choice, Quot.sound"

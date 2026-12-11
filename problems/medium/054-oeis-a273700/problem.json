@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a273700",
+ "num": 54,
+ "tier": "medium",
+ "title": "A273700: Number of active (ON, black) cells at stage 2^n-1 of the two-dimensional cellular automaton defined by \"Rule 865\", based on the 5-",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a273700",
+ "decl": "OMA.S_oeis_a273700.main"
+}

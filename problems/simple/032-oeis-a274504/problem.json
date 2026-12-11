@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a274504",
+ "num": 32,
+ "tier": "simple",
+ "title": "A274504: Primes with Kronecker symbol (p|14) != 1.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a274504",
+ "decl": "OMA.S_oeis_a274504.main"
+}

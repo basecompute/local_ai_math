@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a099237",
+ "num": 76,
+ "tier": "hard",
+ "title": "A099237: a(n) = Sum_{k=0..n} binomial(n*(n-k), k).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a099237",
+ "decl": "OMA.S_oeis_a099237.main"
+}

@@ -1,0 +1,10 @@
+{
+ "problem": "oeis-a378259",
+ "checked_at": "2026-12-03T14:41:51",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:37:33: warning: This simp argument is unused:\n  Finset.sum_range_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Finset.sum_range_succ]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSolution.lean:46:2: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nSolution.lean:51:2: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nSolution.lean:59:2: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nAUDIT_73af5fa172e16864b70c4d42\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 2
+}

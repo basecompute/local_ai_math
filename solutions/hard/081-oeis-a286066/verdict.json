@@ -1,0 +1,10 @@
+{
+ "problem": "oeis-a286066",
+ "checked_at": "2026-12-03T13:34:07",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:185:40: warning: This simp argument is unused:\n  Real.dist_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSolution.lean:188:33: warning: This simp argument is unused:\n  Real.dist_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSolution.lean:712:6: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nSolution.lean:712:6: warning: Unused tactic linter: `omega` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nSolution.lean:883:4: warning: Unused tactic linter: `norm_cast` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nAUDIT_52795cf6ebd5ce06524e72b0\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 1
+}

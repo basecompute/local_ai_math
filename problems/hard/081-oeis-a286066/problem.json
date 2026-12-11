@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a286066",
+ "num": 81,
+ "tier": "hard",
+ "title": "A286066: Positions of 1 in A286064; complement of A286065.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a286066",
+ "decl": "OMA.S_oeis_a286066.main"
+}

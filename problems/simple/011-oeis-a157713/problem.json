@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a157713",
+ "num": 11,
+ "tier": "simple",
+ "title": "A157713: a(n) = (2*n+1)!*(2*n-2)!/((n-1)!*(n!)^2*6).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a157713",
+ "decl": "OMA.S_oeis_a157713.main"
+}

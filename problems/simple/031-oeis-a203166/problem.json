@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a203166",
+ "num": 31,
+ "tier": "simple",
+ "title": "A203166: (n-1)-st elementary symmetric function of the first n terms of (1,2,3,4,5,1,2,3,4,5,...)=A010884.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a203166",
+ "decl": "OMA.S_oeis_a203166.main"
+}

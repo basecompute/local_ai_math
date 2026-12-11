@@ -1,0 +1,82 @@
+num,id,tier,source,title,reference_proof_lines,outcome,solved_on_attempt,budget_out_tokens,budget_minutes,attempts,infra_errors,out_tokens,in_tokens,total_tokens,turns,tool_calls,checks,winning_out_tokens,model_proof_lines
+2,oeis-a121636,simple,OEIS conjectures,A121636: Number of 2-cell columns starting at level 0 in all of deco polyominoes of height n. A deco polyomino is a directed column-convex ,6,solved,1,200000,60,1,0,24958,36608,254590,12,14,1,24958,55
+3,oeis-a131935,simple,OEIS conjectures,A131935: a(n) is the number of Khalimsky-continuous functions with four-point codomain and an n-point range.,6,solved,1,200000,60,1,0,51728,72311,951943,29,29,1,51728,86
+4,oeis-a071282,simple,OEIS conjectures,A071282: Denominators of Peirce sequence of order 3.,7,solved,1,200000,60,1,1,76265,115852,1642761,55,58,2,54062,115
+5,oeis-a152661,simple,OEIS conjectures,A152661: Number of permutations of [n] for which the first two entries have the same parity (n>=2).,7,solved,2,200000,60,2,2,250033,340614,11646250,131,132,3,27109,113
+6,oeis-a180195,simple,OEIS conjectures,"A180195: a(n) = (-1)^n*Sum((-1)^j*b(j), j=1..n), where b(n)=(n-1)!*(n^2 - n + 1) = A001564(n-1) (n>=1).",7,solved,1,200000,60,1,0,39809,50721,413602,13,14,2,39809,96
+7,oeis-a332446,simple,OEIS conjectures,A332446: Numbers k for which A087808(sigma(k)) is equal to A087808(2*k).,7,solved,1,200000,60,1,0,17511,31031,300446,21,23,4,17511,35
+8,oeis-a343913,simple,OEIS conjectures,A343913: Positive integers m such that 2*m^2 - 1 = x^4 + y^4 for some nonnegative integers x and y with |x - y| > 1.,7,solved,2,200000,60,2,1,301111,324493,4875830,55,56,2,67430,56
+9,oeis-a004395,simple,OEIS conjectures,"A004395: Ratios of successive terms are 1,1,2,3,3,4,5,5,6,7,7,...",8,solved,1,200000,60,1,0,132571,204965,8409216,97,97,2,132571,88
+10,oeis-a125792,simple,OEIS conjectures,A125792: Column 2 of table A125790; also equals row sums of matrix power A078121^2.,8,solved,1,200000,60,1,0,12375,22846,199573,15,17,1,12375,44
+11,oeis-a157713,simple,OEIS conjectures,A157713: a(n) = (2*n+1)!*(2*n-2)!/((n-1)!*(n!)^2*6).,8,solved,1,200000,60,1,0,38086,51714,459464,18,20,1,38086,39
+12,oeis-a108475,simple,OEIS conjectures,A108475: Expansion of (1-3*x) / (1-5*x-5*x^2+x^3).,9,solved,1,200000,60,1,0,85993,132032,2366121,39,39,2,85993,111
+13,oeis-a108476,simple,OEIS conjectures,A108476: Expansion of (1-4*x)/(1-6*x-12*x^2+8*x^3).,9,solved,1,200000,60,1,0,79889,110510,1592767,27,29,1,79889,69
+14,oeis-a127769,simple,OEIS conjectures,"A127769: a(n) = 3*C(4*n-2,2*n)/(2*n+1) - 2*0^n.",9,solved,1,200000,60,1,0,42794,57352,623922,23,23,1,42794,51
+15,oeis-a192941,simple,OEIS conjectures,"A192941: Constant term of the reduction by x^2 -> x+1 of the polynomial p(n,x)=(2x+1)(2x+2)...(2x+n).",9,solved,1,200000,60,1,0,80317,122356,1908145,39,44,1,80317,114
+16,oeis-a327836,simple,OEIS conjectures,A327836: Least k > 0 such that n^k == 1 (mod (n+1)^(n+1)).,9,solved,1,200000,60,1,0,40485,58334,693507,22,25,1,40485,58
+17,oeis-a192357,simple,OEIS conjectures,"A192357: Constant term of the reduction of the polynomial p(n,x)=(1/2)((x+3)^n+(x-3)^n) by x^2->x+1.",10,solved,1,200000,60,1,0,102274,162232,4226106,58,60,1,102274,103
+18,oeis-a262965,simple,OEIS conjectures,A262965: Least number k such that k mod s = prime(n) where s is the sum of the distinct primes dividing k.,10,solved,2,200000,60,2,0,119739,183882,2679813,70,73,1,39325,51
+19,oeis-a337951,simple,OEIS conjectures,"A337951: a(n) = 4^(n*(n-1)/2) + 4^(n*(n+1)/2) for n > 0, with a(0) = 1.",10,solved,1,200000,60,1,0,21970,32325,196887,13,14,1,21970,64
+20,RefactorableNumber.zelinsky_refactorable_progression_conjecture,simple,Wikipedia,"Zelinsky's Conjecture (2002, Conjecture 32)",11,solved,1,200000,60,1,0,55769,107216,2447017,40,41,2,55769,53
+21,oeis-a006501,simple,OEIS conjectures,A006501: Expansion of (1+x^2) / ( (1-x)^2 * (1-x^3)^2 ).,11,solved,1,200000,60,1,0,6938,29095,210625,17,18,1,6938,10
+22,oeis-a056158,simple,OEIS conjectures,A056158: Equivalent of the Kurepa hypothesis for left factorial.,12,solved,1,200000,60,1,0,9249,14060,62221,6,6,1,9249,15
+23,oeis-a201686,simple,OEIS conjectures,"A201686: a(n) = binomial(n, [n/2]) - 2.",12,solved,1,200000,60,1,0,104908,141264,3463324,42,44,1,104908,243
+24,oeis-a121285,simple,OEIS conjectures,"A121285: a(0) = 1; for n>0, a(n) = (n+3)*2^(n-2)-n*binomial(n-1, floor( (n-1)/2 ))-(n-1)*binomial(n-2,floor((n-2)/2)).",13,solved,1,200000,60,1,0,132289,186031,4835184,59,59,1,132289,148
+25,oeis-a122122,simple,OEIS conjectures,"A122122: a(0) = 1; for n>0, a(n) = 2*(n+2)*4^(n-2)-(n/4)*((3-4*n)/(1-2*n))*binomial(2*n,n).",13,solved,1,200000,60,1,0,99824,157020,4365900,59,63,1,99824,171
+26,oeis-a290744,simple,OEIS conjectures,A290744: Maximum number of distinct Lyndon factors that can appear in words of length n over an alphabet of size 5.,13,solved,1,200000,60,1,2,244273,342234,7736075,104,104,2,131018,140
+27,oeis-a026021,simple,OEIS conjectures,"A026021: a(n) = T(n, [n/2]), where T is the array defined in A026009.",14,solved,1,200000,60,1,2,304692,413270,10324362,99,100,1,166378,304
+28,oeis-a289873,simple,OEIS conjectures,"A289873: Related to perfect Wichmann rulers: a(n) = ( n^2 - (mod(n, 6) - 3)^2 ) / 3.",14,solved,1,200000,60,1,4,213801,270926,5146999,83,79,1,116036,87
+29,oeis-a374192,simple,OEIS conjectures,"A374192: Number of iterations required to reach 1 or 10 in a modified Collatz trajectory where x -> x/2 if x is even, x -> x+1 if x is odd ",14,solved,1,200000,60,1,0,24684,42090,437206,20,21,1,24684,67
+30,oeis-a127711,simple,OEIS conjectures,"A127711: Inverse of the triangle A(n,k) = 1/F(n+1) if k <= n <= 2k, 0 otherwise.",15,solved,1,200000,60,1,1,136334,219586,4735568,94,100,2,81159,111
+31,oeis-a203166,simple,OEIS conjectures,"A203166: (n-1)-st elementary symmetric function of the first n terms of (1,2,3,4,5,1,2,3,4,5,...)=A010884.",15,solved,1,200000,60,1,3,180174,347542,6458212,87,86,1,138632,103
+32,oeis-a274504,simple,OEIS conjectures,A274504: Primes with Kronecker symbol (p|14) != 1.,15,solved,1,200000,60,1,4,77170,113055,1599505,55,58,1,51433,59
+33,oeis-a378616,simple,OEIS conjectures,A378616: Greatest non prime power <= prime(n).,15,solved,1,200000,60,1,1,51614,110446,2407948,63,70,1,45770,73
+34,oeis-a387064,simple,OEIS conjectures,A387064: Total number of entries in rows 0 to n of Pascal's triangle multiple of n.,15,solved,1,200000,60,1,0,86357,142631,4348796,66,70,1,86357,218
+35,oeis-a037301,medium,OEIS conjectures,A037301: Numbers whose base-2 and base-3 expansions have the same digit sum.,21,solved,1,200000,60,1,0,30462,47435,416841,22,25,1,30462,76
+36,oeis-a217214,medium,OEIS conjectures,"A217214: G.f.: (P-Q*(sqrt(1-4*x)))/(x*(1-4*x)^3) where P=(1-4*x)^3*(1-x-x^2), Q=1-11*x+39*x^2-40*x^3-22*x^4.",21,solved,1,200000,60,1,0,171491,253158,8738249,75,83,1,171491,267
+37,oeis-a261681,medium,OEIS conjectures,"A261681: a(n) = 2^n + binomial(n, floor(n/2)) - 1.",21,solved,3,200000,60,3,0,504723,637144,21939536,201,206,1,104706,142
+38,oeis-a162475,medium,OEIS conjectures,"A162475: Expansion of c(x/(1-x)^4), c(x) the g.f. of A000108.",23,not_solved,,200000,60,3,0,600691,768233,26265188,199,205,0,,
+39,mo-363072,medium,MathOverflow,Frobenius inner product of a zero line-sum matrix and a doubly stochastic matrix,24,solved,3,200000,60,3,0,518287,764159,33403189,233,249,1,118187,197
+40,oeis-a273871,medium,OEIS conjectures,A273871: Primes p such that (4^(p-1)-1) == 0 mod ((p-1)^2+1).,26,solved,1,200000,60,1,0,32363,57087,730986,26,28,1,32363,61
+41,mo-449981,medium,MathOverflow,Recursion for the number of partitions of $m^n-1$ into powers of $m$,29,solved,2,200000,60,2,0,251552,316215,9384882,107,112,1,51546,92
+42,oeis-a067360,medium,OEIS conjectures,A067360: a(n) = 17^n sin(2n arctan(1/4)) or numerator of tan(2n arctan(1/4)).,30,solved,1,200000,60,1,0,80657,115781,2091862,39,39,1,80657,99
+43,oeis-a112992,medium,OEIS conjectures,A112992: Numbers k such that ceiling(2^(2^k mod k)/3) is odd.,30,solved,1,200000,60,1,0,50527,65378,707777,24,25,1,50527,106
+44,oeis-a192344,medium,OEIS conjectures,A192344: Constant term of the reduction of n-th polynomial at A161516 by x^2->x+1.,32,solved,1,200000,60,1,0,183737,271198,10855703,100,103,1,183737,286
+45,oeis-a273400,medium,OEIS conjectures,A273400: a(n) = Catalan(Catalan(Catalan(n))).,32,solved,2,200000,60,2,0,94560,143235,2978787,54,54,1,89973,117
+46,oeis-a291520,medium,OEIS conjectures,"A291520: The arithmetic function uhat(n,4,2).",33,solved,2,200000,60,2,0,306718,424676,12924449,138,141,1,106700,221
+47,oeis-a057663,medium,OEIS conjectures,A057663: Primes p such that p + 2^p is also a prime.,34,solved,1,200000,60,1,0,69630,102937,2016279,41,43,2,69630,125
+48,oeis-a210374,medium,OEIS conjectures,"A210374: Number of 2 X 2 matrices with all terms in {0,1,...,n} and (sum of terms) = n+2.",34,solved,1,200000,60,1,0,191055,307088,16441567,132,134,1,191055,534
+49,oeis-a304030,medium,OEIS conjectures,"A304030: a(n) is the number of steps at which the Collatz ('3x+1') trajectory of n crosses its initial value, or -1 if the number of crossi",34,solved,1,200000,60,1,0,47859,76615,1187130,39,40,1,47859,157
+50,oeis-a362069,medium,OEIS conjectures,A362069: Numbers k such that k + digitsum(k^2) is a square.,39,solved,1,200000,60,1,0,187873,259010,7455395,64,65,1,187873,518
+51,oeis-a135231,medium,OEIS conjectures,A135231: Row sums of triangle A135230.,41,solved,1,200000,60,1,0,115059,180236,5021567,71,71,2,115059,197
+52,oeis-a309952,medium,OEIS conjectures,A309952: XOR contraction of binary representation of n.,44,solved,1,200000,60,1,0,44722,68408,725482,26,30,1,44722,111
+53,oeis-a059140,medium,OEIS conjectures,A059140: A hierarchical sequence (S(W2{2}*c) - see A059126).,51,solved,1,200000,60,1,1,173082,225759,6491237,66,74,1,148853,175
+54,oeis-a273700,medium,OEIS conjectures,"A273700: Number of active (ON, black) cells at stage 2^n-1 of the two-dimensional cellular automaton defined by ""Rule 865"", based on the 5-",53,solved,2,200000,60,2,0,317284,442839,16285499,192,195,1,110884,223
+55,mo-408352,medium,MathOverflow,Vector of only ones by activating the bits,54,solved,1,200000,60,1,0,64708,84496,974804,21,24,1,64708,123
+56,mo-462640,medium,MathOverflow,Amalgamation of commutative subrings,54,solved,1,200000,60,1,0,118324,186716,6826128,77,77,1,118324,95
+57,oeis-a334765,medium,OEIS conjectures,A334765: Numbers m such that the numbers of 1's in the binary expansion of m equals the negative sum of balanced ternary trits of m.,58,solved,1,200000,60,1,0,191245,279205,11788722,101,104,1,191245,445
+58,oeis-a346644,medium,OEIS conjectures,A346644: Least k >= 1 such that sigma(k)/tau(k) has denominator n or zero if no k exists.,60,not_solved,,200000,60,3,0,416448,529163,24017320,166,170,1,,
+59,mo-421810,medium,MathOverflow,Derivative of characteristic polynomial of a graph and derivative of characteristic polynomial of a vertex-deleted subgraph have a common root,64,solved,3,200000,60,3,0,401264,615532,27708202,261,264,4,145052,197
+60,mo-460786,medium,MathOverflow,$R$-recursion for the A235129,64,solved,2,200000,60,2,0,314019,456474,15505341,154,156,1,113584,137
+61,oeis-a220898,medium,OEIS conjectures,A220898: Number of primitive maps on n edges.,65,solved,2,200000,60,2,0,375397,528691,21084056,168,174,1,192200,223
+62,oeis-a054118,medium,OEIS conjectures,"A054118: Subdiagonal T(n,n-3), array T as in A054115.",66,solved,1,200000,60,1,0,81928,105838,1467254,22,22,1,81928,144
+63,mo-503562,medium,MathOverflow,Determinant related to a union-closed family of sets,69,solved,1,200000,60,1,0,143673,186675,4996460,53,53,1,143673,133
+64,oeis-a345651,medium,OEIS conjectures,A345651: Fourth column of A008296.,69,solved,1,200000,60,1,0,136877,214032,6896573,82,83,1,136877,195
+65,mo-205907,medium,MathOverflow,Degree of Chebyshev polynomial necessary,73,solved,1,200000,60,1,0,137756,244171,10746855,89,89,1,137756,382
+66,mo-319396,medium,MathOverflow,Are there any conditions on the moments that make a measure a probability measure?,73,solved,1,200000,60,1,0,94129,168971,6181820,82,84,1,94129,138
+67,oeis-a354478,medium,OEIS conjectures,"A354478: a(n) is the numerator of Sum_{k=1..n} 1 / Stirling1(n,k).",73,solved,1,200000,60,1,0,70479,113132,2306619,46,46,1,70479,186
+68,oeis-a289060,hard,OEIS conjectures,"A289060: a(n) = 3*a(n-1) - 3*a(n-2) + *a(n-3) for n >= 8, where a(0) = 2, a(1) = 4, a(2) = 7, a(3) = 11, a(4) = 17, a(5) = 25, a(6) = 36, a",147,solved,2,500000,150,2,0,388508,534718,17906266,123,126,3,260087,381
+69,mo-442655,hard,MathOverflow,Distance between unitary and anti-unitary matrices,148,solved,1,500000,150,1,1,452255,669174,49751766,222,221,1,355701,545
+70,mo-335694,hard,MathOverflow,Divisibility of the derivatives of a polynomial,175,solved,1,500000,150,1,1,228855,297535,10933137,104,102,1,170815,336
+71,oeis-a378259,hard,OEIS conjectures,"A378259: G.f. satisfies A(x) = Sum_{n>=1} A(x^(2*n))/A(x^n), with A(0) = 0 and A'(0) = 1.",181,solved,2,500000,150,2,1,836451,1244722,158873788,561,565,4,184306,485
+72,oeis-a284354,hard,OEIS conjectures,"A284354: Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellul",182,solved,1,500000,150,1,0,184805,248845,10004722,77,79,1,184805,315
+73,oeis-a227513,hard,OEIS conjectures,A227513: Round(-1/n + 1/log((2n+1)/(2n-1))).,185,solved,3,500000,150,3,0,1253663,1817693,177410315,584,593,3,253639,474
+74,oeis-a307091,hard,OEIS conjectures,"A307091: a(n) = Sum_{k=0..floor(n/2)} (-1)^k * binomial(n,2*k)^2.",186,not_solved,,500000,150,3,0,532411,728946,40337965,249,250,5,,
+75,arxiv-2008.08020,hard,arXiv abstracts,"V Tree -- Continued Fraction Expansion, Stern-Brocot Tree, Minkowski's $?(x)$ Function In Binary: Exponentially Faster",191,solved,1,500000,150,1,0,215087,302694,14535061,97,102,1,215087,615
+76,oeis-a099237,hard,OEIS conjectures,"A099237: a(n) = Sum_{k=0..n} binomial(n*(n-k), k).",211,solved,1,500000,150,1,0,120260,176442,5327507,63,62,1,120260,274
+77,oeis-a184679,hard,OEIS conjectures,A184679: Number of (n+1) X 3 binary arrays with every 2 X 2 subblock singular.,229,solved,1,500000,150,1,0,352594,500382,40172016,161,163,1,352594,549
+78,mo-430643,hard,MathOverflow,An arithmetic inequality,256,solved,2,500000,150,2,0,799781,1556106,112979631,453,453,2,377113,656
+79,OeisA100800.conjecture,hard,OEIS,Conjectures associated with A100800,278,not_solved,,500000,150,3,0,556435,711401,26306428,195,201,7,,
+80,oeis-a221525,hard,OEIS conjectures,A221525: Number of 0..n arrays of length 5 with each element differing from at least one neighbor by 2 or more.,290,solved,2,500000,150,2,0,828231,1246109,160777956,505,512,2,328178,638
+81,oeis-a286066,hard,OEIS conjectures,A286066: Positions of 1 in A286064; complement of A286065.,297,solved,1,500000,150,1,0,291213,415977,27172982,147,148,1,291213,908
+84,mo-334885,hard,MathOverflow,Interlacing sequences by polynomials?,357,solved,2,500000,150,2,0,755503,1002101,83481508,373,374,1,247234,730

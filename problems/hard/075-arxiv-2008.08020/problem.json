@@ -1,0 +1,9 @@
+{
+ "id": "arxiv-2008.08020",
+ "num": 75,
+ "tier": "hard",
+ "title": "V Tree -- Continued Fraction Expansion, Stern-Brocot Tree, Minkowski's $?(x)$ Function In Binary: Exponentially Faster",
+ "source": "arXiv abstracts",
+ "module": "OMAStatements.S_arxiv_2008_08020",
+ "decl": "OMA.S_arxiv_2008_08020.main"
+}

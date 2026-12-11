@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a217214",
+ "num": 36,
+ "tier": "medium",
+ "title": "A217214: G.f.: (P-Q*(sqrt(1-4*x)))/(x*(1-4*x)^3) where P=(1-4*x)^3*(1-x-x^2), Q=1-11*x+39*x^2-40*x^3-22*x^4.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a217214",
+ "decl": "OMA.S_oeis_a217214.main"
+}

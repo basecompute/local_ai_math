@@ -1,0 +1,28 @@
+{
+  "run_name": "my-run",
+  "pi": {
+    "command": "pi",
+    "provider": "local",
+    "model": "Qwen3.8-Flash-Next",
+    "thinking": null,
+    "extra_args": [
+      "--no-context-files",
+      "--offline"
+    ]
+  },
+  "max_output_tokens_per_attempt": 200000,
+  "max_total_tokens_per_attempt": null,
+  "max_attempts_per_problem": 3,
+  "attempt_timeout_minutes": 60,
+  "concurrency": 10,
+  "check_timeout_seconds": 600,
+  "scratch_lean_timeout_seconds": 300,
+  "order": [
+    "simple",
+    "medium",
+    "hard"
+  ],
+  "dashboard_port": 8765,
+  "infra_error_retries": 5,
+  "infra_error_wait_seconds": 30
+}

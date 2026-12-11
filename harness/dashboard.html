@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local model × Lean: math eval</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --panel: #fff; --ink: #1d1d1b; --muted: #6b6b66; --line: #e4e4df;
+    --simple: #2f7d5b; --medium: #b7791f; --hard: #b23a48;
+    --ok: #2f7d5b; --bad: #b23a48; --run: #2b6cb0; --warn: #b7791f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --panel: #1f1f1d; --ink: #ecece8; --muted: #9a9a93; --line: #33332f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 28px 22px 60px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .grid { display: grid; gap: 12px; }
+  .kpis { grid-template-columns: repeat(5, 1fr); margin: 20px 0 12px; }
+  .tiers { grid-template-columns: repeat(3, 1fr); margin-bottom: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  .v { font-size: 28px; font-weight: 650; font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .v small { font-size: 14px; color: var(--muted); font-weight: 500; }
+  .bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; display: flex; margin-top: 10px; }
+  .bar i { display: block; height: 100%; }
+  .tierhead { display: flex; justify-content: space-between; align-items: baseline; }
+  .legend { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #fff; }
+  .t-simple { background: var(--simple); } .t-medium { background: var(--medium); } .t-hard { background: var(--hard); }
+  .now { margin-bottom: 12px; }
+  .now .row { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 8px; }
+  .now .row div { min-width: 120px; }
+  .runitem { padding: 10px 0; border-top: 1px solid var(--line); margin-top: 10px; }
+  .runitem:first-of-type { border-top: none; margin-top: 4px; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; }
+  .filters { display: flex; gap: 6px; margin: 18px 0 8px; flex-wrap: wrap; }
+  .filters button { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 4px 12px; cursor: pointer; font: inherit; font-size: 13px; }
+  .filters button.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+  td.num { font-variant-numeric: tabular-nums; text-align: right; }
+  tr:last-child td { border-bottom: none; }
+  .st { font-weight: 600; }
+  .st-solved { color: var(--ok); } .st-failed { color: var(--bad); } .st-running { color: var(--run); } .st-pending { color: var(--muted); }
+  .dots span { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 3px; vertical-align: middle; }
+  .d-solved { background: var(--ok); } .d-running { background: var(--run); animation: pulse 1s infinite alternate; }
+  .d-token_budget { background: var(--warn); } .d-timeout { background: var(--warn); }
+  .d-gave_up { background: var(--bad); } .d-infra_error { background: var(--muted); }
+  @keyframes pulse { from { opacity: .35; } to { opacity: 1; } }
+  .pid { color: var(--muted); font-size: 12px; }
+  a { color: var(--run); }
+  details summary { cursor: pointer; color: var(--muted); font-size: 12px; }
+  .att { font-size: 12px; margin: 4px 0 0; color: var(--muted); }
+  @media (max-width: 800px) { .kpis { grid-template-columns: repeat(2, 1fr); } .tiers { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Local model × Lean: solved math problems</h1>
+      <div class="sub" id="meta">loading…</div>
+    </div>
+    <div class="sub" id="updated"></div>
+  </header>
+
+  <section class="grid kpis">
+    <div class="card"><div class="k">Attempted</div><div class="v" id="k-att">–</div></div>
+    <div class="card"><div class="k">Solved</div><div class="v" id="k-sol">–</div></div>
+    <div class="card"><div class="k">Solve rate</div><div class="v" id="k-rate">–</div></div>
+    <div class="card"><div class="k">Attempts run</div><div class="v" id="k-runs">–</div></div>
+    <div class="card"><div class="k">Output tokens</div><div class="v" id="k-tok">–</div></div>
+  </section>
+
+  <section class="grid tiers" id="tiers"></section>
+
+  <section class="card now" id="now"></section>
+
+  <div class="filters" id="filters"></div>
+  <table>
+    <thead><tr><th>#</th><th>Tier</th><th>Problem</th><th>Status</th><th>Attempts</th><th class="num">Out tokens</th><th class="num">Time</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="sub">Attempt dots: <span class="dots"><span class="d-solved"></span></span> solved ·
+    <span class="dots"><span class="d-gave_up"></span></span> stopped without proof ·
+    <span class="dots"><span class="d-token_budget"></span></span> token budget / time limit ·
+    <span class="dots"><span class="d-infra_error"></span></span> infrastructure error (not counted) ·
+    <span class="dots"><span class="d-running"></span></span> running. Refreshes every 3 s.</p>
+</main>
+<script>
+const TIERS = ["simple", "medium", "hard"];
+let filter = "all", data = null;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = n => n >= 1e6 ? (n/1e6).toFixed(2) + "M" : n >= 1e3 ? (n/1e3).toFixed(1) + "k" : String(n || 0);
+const dur = s => { s = Math.round(s || 0); const h = Math.floor(s/3600), m = Math.floor(s%3600/60), x = s%60;
+  return h ? `${h}h ${m}m` : m ? `${m}m ${x}s` : `${x}s`; };
+const pct = (a, b) => b ? Math.round(100*a/b) + "%" : "–";
+const finished = p => p.status === "solved" || p.status === "failed";
+const outTok = p => p.attempts.reduce((s, a) => s + (a.out_tokens || 0), 0);
+const secs = p => p.attempts.reduce((s, a) => s + (a.seconds || 0), 0);
+
+function render() {
+  const openIds = new Set([...document.querySelectorAll("details[open]")].map(x => x.dataset.id));
+  const d = data, P = d.problems, c = d.config || {};
+  document.getElementById("meta").innerHTML =
+    `run <b>${esc(d.run)}</b> · model <span class="mono">${esc((c.pi||{}).model || "?")}</span> · ` +
+    `budget ${fmt(c.max_output_tokens_per_attempt)} output tokens × ${c.max_attempts_per_problem} attempts, ` +
+    `${c.attempt_timeout_minutes} min/attempt · ${c.concurrency || 1} in parallel · runner: <b>${esc(d.runner)}</b>`;
+  document.getElementById("updated").textContent = "updated " + (d.updated || "").replace("T", " ");
+  const att = P.filter(finished), sol = P.filter(p => p.status === "solved");
+  const runs = P.reduce((s, p) => s + p.attempts.filter(a => a.status !== "infra_error").length, 0);
+  document.getElementById("k-att").innerHTML = `${att.length}<small> / ${P.length}</small>`;
+  document.getElementById("k-sol").innerHTML = `${sol.length}<small> / ${att.length}</small>`;
+  document.getElementById("k-rate").textContent = pct(sol.length, att.length);
+  document.getElementById("k-runs").textContent = runs;
+  document.getElementById("k-tok").textContent = fmt(P.reduce((s, p) => s + outTok(p), 0));
+
+  document.getElementById("tiers").innerHTML = TIERS.map(t => {
+    const all = P.filter(p => p.tier === t), a = all.filter(finished), s = all.filter(p => p.status === "solved");
+    const f = a.length - s.length, n = all.length || 1;
+    return `<div class="card"><div class="tierhead"><span class="pill t-${t}">${t}</span>
+      <span class="v" style="font-size:22px">${s.length}<small> solved / ${a.length} attempted / ${all.length}</small></span></div>
+      <div class="bar"><i style="width:${100*s.length/n}%;background:var(--ok)"></i><i style="width:${100*f/n}%;background:var(--bad)"></i></div>
+      <div class="legend">solve rate ${pct(s.length, a.length)} · ${f} failed · ${all.length - a.length} to go</div></div>`;
+  }).join("");
+
+  const now = document.getElementById("now");
+  const running = Object.values(d.running || {}).sort((a, b) => a.num - b.num);
+  if (running.length) {
+    now.innerHTML = `<div class="k">Now running (${running.length} of ${c.concurrency || 1} slots)</div>` + running.map(cur => {
+      const p = P.find(x => x.id === cur.id) || {attempts: []}, a = p.attempts[p.attempts.length - 1] || {};
+      const used = a.out_tokens || 0, frac = Math.min(1, used / (cur.budget || 1)), tfrac = Math.min(1, (a.seconds || 0) / (cur.timeout_seconds || 1));
+      const lc = cur.last_check;
+      return `<div class="runitem">
+        <div><span class="pill t-${cur.tier}">${cur.tier}</span> <b>#${String(cur.num).padStart(3,"0")} ${esc(cur.title)}</b> <span class="pid mono">${esc(cur.id)}</span></div>
+        <div class="row">
+          <div><div class="k">Attempt</div><b>${cur.attempt}</b> (max ${cur.max_attempts})</div>
+          <div style="flex:1;min-width:200px"><div class="k">Output tokens</div><b>${fmt(used)}</b> / ${fmt(cur.budget)}
+            <div class="bar"><i style="width:${100*frac}%;background:${frac > .85 ? "var(--warn)" : "var(--run)"}"></i></div></div>
+          <div style="flex:1;min-width:160px"><div class="k">Time</div><b>${dur(a.seconds)}</b> / ${dur(cur.timeout_seconds)}
+            <div class="bar"><i style="width:${100*tfrac}%;background:var(--muted)"></i></div></div>
+          <div><div class="k">Turns · tools · checks</div><b>${a.turns||0} · ${a.tool_calls||0} · ${a.checks||0}</b></div>
+          <div><div class="k">Context</div><b>${fmt(a.context_tokens)}</b></div>
+        </div>
+        ${lc ? `<div class="att">last ./check: <b class="${lc.verdict === "accepted" ? "st-solved" : "st-failed"}">${esc(lc.verdict)}</b> ${esc(lc.reason)}</div>` : ""}</div>`;
+    }).join("");
+  } else {
+    now.innerHTML = `<div class="k">Now running</div><div class="sub" style="margin-top:4px">nothing (runner ${esc(d.runner)})</div>`;
+  }
+
+  const counts = {all: P.length};
+  for (const t of TIERS) counts[t] = P.filter(p => p.tier === t).length;
+  for (const s of ["solved", "failed", "pending"]) counts[s] = P.filter(p => p.status === s).length;
+  document.getElementById("filters").innerHTML = ["all", ...TIERS, "solved", "failed", "pending"].map(f =>
+    `<button class="${f === filter ? "on" : ""}" data-f="${f}">${f} (${counts[f]})</button>`).join("");
+
+  const rows = P.filter(p => filter === "all" || p.tier === filter || p.status === filter);
+  document.getElementById("rows").innerHTML = rows.map(p => {
+    const dots = p.attempts.map(a => `<span class="d-${a.status}" title="attempt ${a.n}: ${esc(a.status)} · ${fmt(a.out_tokens)} tok · ${dur(a.seconds)}"></span>`).join("");
+    const det = p.attempts.filter(a => a.status !== "running").map(a =>
+      `<div class="att">#${a.n} <b>${esc(a.status)}</b> · ${fmt(a.out_tokens)} out tok · ${a.checks} checks · ${dur(a.seconds)} · ${esc(a.reason || "")}
+       · <a href="/files/${esc(a.dir)}/Solution.final.lean" target="_blank">Solution</a>
+       · <a href="/files/${esc(a.dir)}/final_verdict.json" target="_blank">verdict</a>
+       · <a href="/files/${esc(a.dir)}/events.jsonl" target="_blank">transcript</a></div>`).join("");
+    return `<tr><td class="num">${String(p.num).padStart(3,"0")}</td><td><span class="pill t-${p.tier}">${p.tier}</span></td>
+      <td>${esc(p.title)}<div class="pid mono">${esc(p.id)} · ${esc(p.source)}</div>${det ? `<details data-id="${esc(p.id)}" ${openIds.has(p.id) ? "open" : ""}><summary>attempts</summary>${det}</details>` : ""}</td>
+      <td class="st st-${p.status}">${p.status}</td><td class="dots">${dots}</td>
+      <td class="num">${fmt(outTok(p))}</td><td class="num">${dur(secs(p))}</td></tr>`;
+  }).join("");
+}
+
+document.addEventListener("click", e => { const b = e.target.closest("button[data-f]"); if (b) { filter = b.dataset.f; render(); } });
+async function tick() {
+  try { const r = await fetch("/state.json", {cache: "no-store"}); if (r.ok) { data = await r.json(); render(); } }
+  catch (e) { document.getElementById("updated").textContent = "dashboard server not reachable"; }
+}
+tick(); setInterval(tick, 3000);
+</script>
+</body>
+</html>

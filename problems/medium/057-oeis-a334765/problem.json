@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a334765",
+ "num": 57,
+ "tier": "medium",
+ "title": "A334765: Numbers m such that the numbers of 1's in the binary expansion of m equals the negative sum of balanced ternary trits of m.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a334765",
+ "decl": "OMA.S_oeis_a334765.main"
+}

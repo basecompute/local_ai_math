@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a343913",
+ "num": 8,
+ "tier": "simple",
+ "title": "A343913: Positive integers m such that 2*m^2 - 1 = x^4 + y^4 for some nonnegative integers x and y with |x - y| > 1.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a343913",
+ "decl": "OMA.S_oeis_a343913.main"
+}

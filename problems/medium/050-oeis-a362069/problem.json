@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a362069",
+ "num": 50,
+ "tier": "medium",
+ "title": "A362069: Numbers k such that k + digitsum(k^2) is a square.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a362069",
+ "decl": "OMA.S_oeis_a362069.main"
+}

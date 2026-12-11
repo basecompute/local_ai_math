@@ -1,0 +1,9 @@
+{
+ "id": "mo-503562",
+ "num": 63,
+ "tier": "medium",
+ "title": "Determinant related to a union-closed family of sets",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_503562",
+ "decl": "OMA.S_mo_503562.main"
+}

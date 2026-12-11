@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a354478",
+ "num": 67,
+ "tier": "medium",
+ "title": "A354478: a(n) is the numerator of Sum_{k=1..n} 1 / Stirling1(n,k).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a354478",
+ "decl": "OMA.S_oeis_a354478.main"
+}

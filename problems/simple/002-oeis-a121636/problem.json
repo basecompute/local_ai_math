@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a121636",
+ "num": 2,
+ "tier": "simple",
+ "title": "A121636: Number of 2-cell columns starting at level 0 in all of deco polyominoes of height n. A deco polyomino is a directed column-convex ",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a121636",
+ "decl": "OMA.S_oeis_a121636.main"
+}

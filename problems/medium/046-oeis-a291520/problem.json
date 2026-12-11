@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a291520",
+ "num": 46,
+ "tier": "medium",
+ "title": "A291520: The arithmetic function uhat(n,4,2).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a291520",
+ "decl": "OMA.S_oeis_a291520.main"
+}

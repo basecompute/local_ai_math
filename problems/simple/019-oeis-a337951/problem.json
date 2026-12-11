@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a337951",
+ "num": 19,
+ "tier": "simple",
+ "title": "A337951: a(n) = 4^(n*(n-1)/2) + 4^(n*(n+1)/2) for n > 0, with a(0) = 1.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a337951",
+ "decl": "OMA.S_oeis_a337951.main"
+}

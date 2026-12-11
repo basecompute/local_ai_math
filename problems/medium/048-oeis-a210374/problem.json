@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a210374",
+ "num": 48,
+ "tier": "medium",
+ "title": "A210374: Number of 2 X 2 matrices with all terms in {0,1,...,n} and (sum of terms) = n+2.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a210374",
+ "decl": "OMA.S_oeis_a210374.main"
+}

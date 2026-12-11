@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a059140",
+ "num": 53,
+ "tier": "medium",
+ "title": "A059140: A hierarchical sequence (S(W2{2}*c) - see A059126).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a059140",
+ "decl": "OMA.S_oeis_a059140.main"
+}

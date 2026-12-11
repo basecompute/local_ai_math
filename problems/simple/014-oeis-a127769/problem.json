@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a127769",
+ "num": 14,
+ "tier": "simple",
+ "title": "A127769: a(n) = 3*C(4*n-2,2*n)/(2*n+1) - 2*0^n.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a127769",
+ "decl": "OMA.S_oeis_a127769.main"
+}

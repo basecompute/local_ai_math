@@ -1,0 +1,10 @@
+{
+ "problem": "oeis-a192344",
+ "checked_at": "2026-12-02T15:23:46",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:33:61: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nSolution.lean:267:37: warning: This simp argument is unused:\n  sub_self\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [h, h', h'', if_false]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nAUDIT_e115c4d53911cf9f6e9d4328\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 1
+}

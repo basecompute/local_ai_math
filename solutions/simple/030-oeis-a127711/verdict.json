@@ -1,0 +1,10 @@
+{
+ "problem": "oeis-a127711",
+ "checked_at": "2026-12-02T14:31:46",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "AUDIT_e475589e4b9f2c3ef095521e\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 1
+}

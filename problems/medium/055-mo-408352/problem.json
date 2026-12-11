@@ -1,0 +1,9 @@
+{
+ "id": "mo-408352",
+ "num": 55,
+ "tier": "medium",
+ "title": "Vector of only ones by activating the bits",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_408352",
+ "decl": "OMA.S_mo_408352.main"
+}

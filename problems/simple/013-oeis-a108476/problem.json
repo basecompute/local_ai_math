@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a108476",
+ "num": 13,
+ "tier": "simple",
+ "title": "A108476: Expansion of (1-4*x)/(1-6*x-12*x^2+8*x^3).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a108476",
+ "decl": "OMA.S_oeis_a108476.main"
+}

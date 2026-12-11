@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a121285",
+ "num": 24,
+ "tier": "simple",
+ "title": "A121285: a(0) = 1; for n>0, a(n) = (n+3)*2^(n-2)-n*binomial(n-1, floor( (n-1)/2 ))-(n-1)*binomial(n-2,floor((n-2)/2)).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a121285",
+ "decl": "OMA.S_oeis_a121285.main"
+}

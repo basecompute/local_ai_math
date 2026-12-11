@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a184679",
+ "num": 77,
+ "tier": "hard",
+ "title": "A184679: Number of (n+1) X 3 binary arrays with every 2 X 2 subblock singular.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a184679",
+ "decl": "OMA.S_oeis_a184679.main"
+}

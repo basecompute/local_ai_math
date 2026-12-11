@@ -1,0 +1,9 @@
+{
+ "id": "mo-460786",
+ "num": 60,
+ "tier": "medium",
+ "title": "$R$-recursion for the A235129",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_460786",
+ "decl": "OMA.S_mo_460786.main"
+}

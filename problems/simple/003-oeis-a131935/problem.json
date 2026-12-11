@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a131935",
+ "num": 3,
+ "tier": "simple",
+ "title": "A131935: a(n) is the number of Khalimsky-continuous functions with four-point codomain and an n-point range.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a131935",
+ "decl": "OMA.S_oeis_a131935.main"
+}

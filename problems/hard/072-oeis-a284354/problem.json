@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a284354",
+ "num": 72,
+ "tier": "hard",
+ "title": "A284354: Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth of the two-dimensional cellul",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a284354",
+ "decl": "OMA.S_oeis_a284354.main"
+}

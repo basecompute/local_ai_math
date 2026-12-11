@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a180195",
+ "num": 6,
+ "tier": "simple",
+ "title": "A180195: a(n) = (-1)^n*Sum((-1)^j*b(j), j=1..n), where b(n)=(n-1)!*(n^2 - n + 1) = A001564(n-1) (n>=1).",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a180195",
+ "decl": "OMA.S_oeis_a180195.main"
+}

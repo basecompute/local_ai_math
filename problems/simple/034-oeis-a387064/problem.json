@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a387064",
+ "num": 34,
+ "tier": "simple",
+ "title": "A387064: Total number of entries in rows 0 to n of Pascal's triangle multiple of n.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a387064",
+ "decl": "OMA.S_oeis_a387064.main"
+}

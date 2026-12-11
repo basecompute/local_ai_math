@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a071282",
+ "num": 4,
+ "tier": "simple",
+ "title": "A071282: Denominators of Peirce sequence of order 3.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a071282",
+ "decl": "OMA.S_oeis_a071282.main"
+}

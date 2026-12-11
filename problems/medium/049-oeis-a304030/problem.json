@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a304030",
+ "num": 49,
+ "tier": "medium",
+ "title": "A304030: a(n) is the number of steps at which the Collatz ('3x+1') trajectory of n crosses its initial value, or -1 if the number of crossi",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a304030",
+ "decl": "OMA.S_oeis_a304030.main"
+}

@@ -1,0 +1,10 @@
+{
+ "problem": "oeis-a026021",
+ "checked_at": "2026-12-02T14:49:34",
+ "theorem": "OMA.solution",
+ "polarity": "proof",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Solution.lean:210:49: warning: This simp argument is unused:\n  F9\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [F0, F1, F2, F3, F4, F5, F6, F7, F8, G7, G8, G9, G10, G11]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nSolution.lean:210:70: warning: This simp argument is unused:\n  G11\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [F0, F1, F2, F3, F4, F5, F6, F7, F8, F9, G7, G8, G9, G10]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nAUDIT_23c209ce62a9f9b047424f80\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "attempt": 1
+}

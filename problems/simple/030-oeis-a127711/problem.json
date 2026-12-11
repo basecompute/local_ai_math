@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a127711",
+ "num": 30,
+ "tier": "simple",
+ "title": "A127711: Inverse of the triangle A(n,k) = 1/F(n+1) if k <= n <= 2k, 0 otherwise.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a127711",
+ "decl": "OMA.S_oeis_a127711.main"
+}

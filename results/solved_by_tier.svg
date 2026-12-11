@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Problems solved by Qwen3.8-Flash-Next, per difficulty tier">
+<style>
+.t1{fill:#191919}.t2{fill:#666666}.s1{fill:#257de0}.s3{fill:#d9d9d9}.bg{fill:#ffffff}.lab-in{fill:#ffffff}
+@media (prefers-color-scheme: dark){.t1{fill:#efefef}.t2{fill:#9c9c9c}.s1{fill:#338ced}.s3{fill:#3a3a3a}.bg{fill:#191919}}
+</style>
+<rect x="0" y="0" width="720" height="290" rx="8" class="bg"/>
+<text x="20" y="30" class="t1" font-size="17" font-weight="600">Open problems solved by Qwen3.8-Flash-Next: 77 of 81</text>
+<text x="20" y="52" class="t2" font-size="12.5">Kernel-checked Lean 4 proofs, up to 3 independent attempts per problem, by difficulty tier.</text>
+<rect x="20" y="256" width="12" height="12" rx="3" class="s1"/>
+<text x="38" y="266" class="t2" font-size="12">Solved (kernel-checked proof)</text>
+<rect x="225.10000000000002" y="256" width="12" height="12" rx="3" class="s3"/>
+<text x="243.10000000000002" y="266" class="t2" font-size="12">Not solved in 3 attempts</text>
+<text x="80" y="98.0" class="t1" font-size="14" text-anchor="end">Simple</text>
+<rect x="92.0" y="76" width="512.0" height="34" rx="4" class="s1"><title>Simple: 33 solved (kernel-checked proof)</title></rect>
+<text x="348.0" y="98.0" class="lab-in" font-size="13" font-weight="600" text-anchor="middle">33</text>
+<text x="614.0" y="98.0" class="t2" font-size="13">33/33</text>
+<text x="80" y="150.0" class="t1" font-size="14" text-anchor="end">Medium</text>
+<rect x="92.0" y="128" width="480.8" height="34" rx="4" class="s1"><title>Medium: 31 solved (kernel-checked proof)</title></rect>
+<text x="332.4" y="150.0" class="lab-in" font-size="13" font-weight="600" text-anchor="middle">31</text>
+<rect x="574.8" y="128" width="29.2" height="34" rx="4" class="s3"><title>Medium: 2 not solved in 3 attempts</title></rect>
+<text x="589.4" y="150.0" class="t1" font-size="13" font-weight="600" text-anchor="middle">2</text>
+<text x="614.0" y="150.0" class="t2" font-size="13">31/33</text>
+<text x="80" y="202.0" class="t1" font-size="14" text-anchor="end">Hard</text>
+<rect x="92.0" y="180" width="200.5" height="34" rx="4" class="s1"><title>Hard: 13 solved (kernel-checked proof)</title></rect>
+<text x="192.2" y="202.0" class="lab-in" font-size="13" font-weight="600" text-anchor="middle">13</text>
+<rect x="294.5" y="180" width="29.2" height="34" rx="4" class="s3"><title>Hard: 2 not solved in 3 attempts</title></rect>
+<text x="309.1" y="202.0" class="t1" font-size="13" font-weight="600" text-anchor="middle">2</text>
+<text x="333.6" y="202.0" class="t2" font-size="13">13/15</text>
+</svg>

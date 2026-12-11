@@ -1,0 +1,9 @@
+{
+ "id": "mo-319396",
+ "num": 66,
+ "tier": "medium",
+ "title": "Are there any conditions on the moments that make a measure a probability measure?",
+ "source": "MathOverflow",
+ "module": "OMAStatements.S_mo_319396",
+ "decl": "OMA.S_mo_319396.main"
+}

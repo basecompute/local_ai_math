@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a054118",
+ "num": 62,
+ "tier": "medium",
+ "title": "A054118: Subdiagonal T(n,n-3), array T as in A054115.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a054118",
+ "decl": "OMA.S_oeis_a054118.main"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a056158",
+ "num": 22,
+ "tier": "simple",
+ "title": "A056158: Equivalent of the Kurepa hypothesis for left factorial.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a056158",
+ "decl": "OMA.S_oeis_a056158.main"
+}

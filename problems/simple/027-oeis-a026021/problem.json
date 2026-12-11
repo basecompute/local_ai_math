@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a026021",
+ "num": 27,
+ "tier": "simple",
+ "title": "A026021: a(n) = T(n, [n/2]), where T is the array defined in A026009.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a026021",
+ "decl": "OMA.S_oeis_a026021.main"
+}

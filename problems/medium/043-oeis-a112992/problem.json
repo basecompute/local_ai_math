@@ -1,0 +1,9 @@
+{
+ "id": "oeis-a112992",
+ "num": 43,
+ "tier": "medium",
+ "title": "A112992: Numbers k such that ceiling(2^(2^k mod k)/3) is odd.",
+ "source": "OEIS conjectures",
+ "module": "OMAStatements.S_oeis_a112992",
+ "decl": "OMA.S_oeis_a112992.main"
+}
